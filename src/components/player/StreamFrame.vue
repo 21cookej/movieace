@@ -198,7 +198,7 @@ export default defineComponent({
     position: relative;
     width: 100%;
     isolation: isolate;
-
+    sandbox="allow-scripts allow-same-origin allow-forms allow-presentation"
     &__bloom {
         position: absolute;
         inset: -10% -5%;
